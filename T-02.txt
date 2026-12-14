@@ -1,0 +1,16 @@
+Card Serial: T-02
+
+Title: Add Employee
+
+User Story:
+
+As an Admin,
+I want to add new employee accounts,
+So that I can maintain employee records in the banking system.
+
+Acceptance Criteria:
+
+1. Admin can enter employee information.
+2. Required fields must be validated.
+3. Employee information is saved successfully.
+4. A confirmation message is displayed.
