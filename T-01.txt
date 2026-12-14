@@ -1,0 +1,16 @@
+Card Serial number: T-01
+
+Title: Admin Login
+
+User Story:
+
+As an Admin,
+I want to log in with my valid credentials,
+So that I can securely access the admin dashboard.
+
+Acceptance Criteria:
+
+1.At first Admin can enter username and password.
+2. Valid credentials allow successful login.
+3. Invalid credentials display an error message.
+4. Admin is redirected to the dashboard after login.
